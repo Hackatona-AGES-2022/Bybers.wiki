@@ -1,1 +1,1 @@
-BD do KUKU
+Banco de Dados não relacional
