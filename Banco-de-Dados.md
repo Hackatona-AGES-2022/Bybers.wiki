@@ -4,7 +4,7 @@ Para nosso Banco de Dados escolhemos utilizar o modelo de dados não relacional,
 
 
 
-## Modelagem conceitual
-![image](https://user-images.githubusercontent.com/72428522/170821674-2ffe02d5-e977-4eb4-bc47-74610c9e6147.png)
+## Modelagem lógica não relacional
+![image](https://user-images.githubusercontent.com/72428522/170842515-561714f0-4771-4e64-a095-b8f7a1720af3.png)
 
 
