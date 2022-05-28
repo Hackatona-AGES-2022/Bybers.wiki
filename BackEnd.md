@@ -11,7 +11,7 @@ Utilizamos NodeJs para a criação de nossa API.
 Utilizamos modelo de controladores para manejar as rotas e acesso as entidades do banco de dados.
 
 Nossas rotas:
-* usersControllers
+*** usersControllers**
 - POST api/user/create
     Criação de um novo usuário.
 - GET api/user/getOne/:id
@@ -21,7 +21,7 @@ Nossas rotas:
 - DELETE api/user/delete/:id
     Exclusão de um usuário a partir do seu identificador.
 
-* userDayController
+*** userDayController**
 - POST api/user-day/create
     Criação e inicialização de um dia relacionado ao usuário pelo seu identificador
 - GET api/user-day/getNext7Days/:user_id
@@ -29,7 +29,7 @@ Nossas rotas:
 - GET api/user-day/getOne/:id
     Busca de um dia específico pelo identificador do usuário para uma data específica.
 
-* activityController
+*** activityController**
 - GET api/activities/getAllActivitiesByDay/:user_id
     Busca de todas as atividades cadastradas para um dia específico, mapeada pelo usuário e o dia em questão.
 - POST api/activities/create/:user_id
