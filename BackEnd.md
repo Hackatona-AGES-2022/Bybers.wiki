@@ -11,7 +11,8 @@ Utilizamos NodeJs para a criação de nossa API.
 Utilizamos modelo de controladores para manejar as rotas e acesso as entidades do banco de dados.
 
 Nossas rotas:
-*** usersControllers**
+
+**usersControllers**
 - POST api/user/create
     
 Criação de um novo usuário.
