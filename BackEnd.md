@@ -16,7 +16,8 @@ Nossas rotas:
     
 Criação de um novo usuário.
 - GET api/user/getOne/:id
-    Busca de um usuári específico pelo seu identificador.
+
+Busca de um usuário específico pelo seu identificador.
 - PATCH api/user/update/:id
     Atualização das inforações de um usuário a partir do seu identificador.
 - DELETE api/user/delete/:id
