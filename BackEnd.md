@@ -13,7 +13,8 @@ Utilizamos modelo de controladores para manejar as rotas e acesso as entidades d
 Nossas rotas:
 *** usersControllers**
 - POST api/user/create
-    Criação de um novo usuário.
+    
+Criação de um novo usuário.
 - GET api/user/getOne/:id
     Busca de um usuári específico pelo seu identificador.
 - PATCH api/user/update/:id
