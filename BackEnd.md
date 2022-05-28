@@ -25,7 +25,7 @@ Atualização das inforações de um usuário a partir do seu identificador.
 
 Exclusão de um usuário a partir do seu identificador.
 
-*** userDayController**
+* userDayController
 - POST api/user-day/create
 
 Criação e inicialização de um dia relacionado ao usuário pelo seu identificador
@@ -35,7 +35,7 @@ Busca dos ultimos sete dias cadastrados pelo usuário.
 - GET api/user-day/getOne/:id
     Busca de um dia específico pelo identificador do usuário para uma data específica.
 
-*** activityController**
+* activityController
 - GET api/activities/getAllActivitiesByDay/:user_id
 
 Busca de todas as atividades cadastradas para um dia específico, mapeada pelo usuário e o dia em questão.
